@@ -6,7 +6,7 @@ An entry for the make.fun competition **Your Cat's Name and Why It's Called That
 
 > Beans — named for the pink jellybeans on his paws, which he shows off every night by flopping belly-up in the middle of the hallway.
 
-A cat named for the pink toe beans on his paws — a name you can see the moment he flops belly-up in the hallway to show them off. Short, specific, and honest: the name is the reason.
+Beans is named for the pink jellybean toe beans on his paws — and he knows it, flopping belly-up in the hallway every night to show them off. A real cat, a real nightly habit, told in one line.
 
 ## Run it
 
